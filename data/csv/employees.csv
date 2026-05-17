@@ -1,0 +1,7 @@
+employee_id,name,role,department,security_level,owner_team
+EMP-101,David Kim,Lead Engineer,Engineering,2,SRE-Team
+EMP-102,Sarah Jenkins,Financial Controller,Finance,2,Finance-Strategy-Team
+EMP-103,Robert Brown,CEO,Executive,3,Leadership
+EMP-104,Alice Wong,Junior Developer,Engineering,1,App-Dev
+EMP-105,Michael Chen,HR Lead,Human Resources,2,HR-People-Ops
+EMP-106,Elena Rodriguez,Compliance Officer,Compliance,3,Compliance-Leadership

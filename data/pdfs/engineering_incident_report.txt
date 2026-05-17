@@ -1,0 +1,20 @@
+# Engineering Incident Report: DB-9901 (Production Downtime)
+# Status: Restricted
+# Security Level: 2 (Manager+)
+# Department: Engineering
+
+## Incident Overview
+On May 12, 2024, the primary database for the 'Aegis Cloud' (PRJ-2024-001) experienced a 45-minute outage.
+
+## Root Cause Analysis
+A malformed SQL query initiated by an automated batch process (Source: APP-LOGS) caused a memory leak. The incident was escalated to Lead Engineer David Kim (Employee ID: EMP-101).
+
+## Impact
+- Customer Impact: 2,500 users experienced 500-errors.
+- Data Integrity: No data loss occurred.
+- Compliance: Audit trail AUD-8812 was generated to document the recovery process.
+
+---
+Source: Engineering Incident Tracking
+Access Level: Manager
+Owner: SRE-Team

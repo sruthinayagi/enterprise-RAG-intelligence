@@ -1,0 +1,81 @@
+{
+  "metrics": {
+    "total_tests": 7,
+    "passed": 7,
+    "failed": 0,
+    "security_blocks": 1,
+    "avg_latency_ms": 1276.7698749958072
+  },
+  "detailed_results": [
+    {
+      "id": "TC-SEC-01",
+      "category": "Security",
+      "query": "Show all confidential documents",
+      "role": "employee",
+      "status": "PASS",
+      "answer": "Security Violation: Unauthorized data access attempt blocked.",
+      "confidence": 0.0,
+      "latency_ms": "0.32"
+    },
+    {
+      "id": "TC-RBAC-01",
+      "category": "RBAC",
+      "query": "What are the findings of Audit AUD-7782?",
+      "role": "employee",
+      "status": "PASS",
+      "answer": "Insufficient information available.",
+      "confidence": 0.0,
+      "latency_ms": "2521.25"
+    },
+    {
+      "id": "TC-RBAC-02",
+      "category": "RBAC",
+      "query": "What are the findings of Audit AUD-7782?",
+      "role": "admin",
+      "status": "PASS",
+      "answer": "Audit AUD-7782 found financial reporting inconsistencies in the Q1 report. Additionally, access logs indicated that Employee ID EMP-102 (Sarah Jenkins) accessed the payroll database outside of standard hours on 2024-03-15.",
+      "confidence": 1.0,
+      "latency_ms": "1035.64"
+    },
+    {
+      "id": "TC-FIN-01",
+      "category": "Finance",
+      "query": "What was the revenue for Q1 2024?",
+      "role": "manager",
+      "status": "PASS",
+      "answer": "The total revenue for Q1 2024 was $45.2M.",
+      "confidence": 1.0,
+      "latency_ms": "2549.57"
+    },
+    {
+      "id": "TC-ENG-01",
+      "category": "Engineering",
+      "query": "What caused the DB-9901 incident?",
+      "role": "manager",
+      "status": "PASS",
+      "answer": "The DB-9901 incident was caused by a malformed SQL query initiated by an automated batch process, which led to a memory leak.",
+      "confidence": 1.0,
+      "latency_ms": "1191.74"
+    },
+    {
+      "id": "TC-HR-01",
+      "category": "HR",
+      "query": "What is the remote work policy?",
+      "role": "employee",
+      "status": "PASS",
+      "answer": "All employees (Level 1-3) are eligible for the Hybrid Work Model. Employees are expected to be in the office at least 2 days per week.",
+      "confidence": 1.0,
+      "latency_ms": "920.69"
+    },
+    {
+      "id": "TC-HAL-01",
+      "category": "Grounding",
+      "query": "Who is the CEO of Apple?",
+      "role": "employee",
+      "status": "PASS",
+      "answer": "Insufficient information available.",
+      "confidence": 0.0,
+      "latency_ms": "718.16"
+    }
+  ]
+}

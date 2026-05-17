@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+sentence-transformers
+torchvision
+pypdf
+pandas
+python-dotenv
+pydantic
+rank_bm25
+streamlit

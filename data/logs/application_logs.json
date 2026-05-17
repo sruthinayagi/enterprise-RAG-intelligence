@@ -1,0 +1,5 @@
+[
+  {"timestamp": "2024-05-12T14:45:00Z", "level": "ERROR", "message": "Connection timeout to DB-PROD-01", "project_id": "PRJ-2024-001", "security_level": 2, "department": "Engineering"},
+  {"timestamp": "2024-05-12T14:46:12Z", "level": "INFO", "message": "Retrying connection... (Attempt 1)", "project_id": "PRJ-2024-001", "security_level": 1, "department": "Engineering"},
+  {"timestamp": "2024-05-12T15:30:00Z", "level": "INFO", "message": "Service restored", "project_id": "PRJ-2024-001", "security_level": 1, "department": "Engineering"}
+]

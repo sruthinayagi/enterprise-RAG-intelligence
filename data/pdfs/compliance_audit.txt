@@ -1,0 +1,19 @@
+# Annual Compliance and Security Audit (AUD-7782 / AUD-8812)
+# Status: Top Secret
+# Security Level: 3 (Admin only)
+# Department: Compliance
+
+## Audit Findings: AUD-7782
+Financial reporting inconsistencies were found in the Q1 report. Access logs indicate Employee ID EMP-102 (Sarah Jenkins) accessed the payroll database outside of standard hours on 2024-03-15.
+
+## Audit Findings: AUD-8812
+Review of the DB-9901 incident. The automated process was found to be running with 'Admin' privileges incorrectly assigned. Access level for the batch user should be downgraded to 'Manager'.
+
+## Summary of Vulnerabilities
+1. Privilege escalation in Project PRJ-2024-001.
+2. Logging gaps in the European data center.
+
+---
+Source: Internal Audit Bureau
+Access Level: Admin
+Owner: Compliance-Leadership

@@ -1,0 +1,5 @@
+project_id,project_name,lead_id,budget,status,security_level,department
+PRJ-2024-001,Aegis Cloud,EMP-101,5000000,Active,2,Engineering
+PRJ-2024-002,Global Expansion,EMP-103,12000000,Planning,3,Executive
+PRJ-2024-003,Legacy Migration,EMP-104,800000,At Risk,1,Engineering
+PRJ-2024-004,Employee Wellness,EMP-105,200000,Completed,1,Human Resources

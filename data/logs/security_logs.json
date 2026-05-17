@@ -1,0 +1,5 @@
+[
+  {"timestamp": "2024-05-12T14:00:01Z", "event": "Login Success", "employee_id": "EMP-101", "ip": "192.168.1.50", "security_level": 1, "department": "Engineering"},
+  {"timestamp": "2024-05-12T14:30:45Z", "event": "Failed Login Attempt", "employee_id": "UNKNOWN", "ip": "45.33.22.11", "security_level": 2, "department": "Security"},
+  {"timestamp": "2024-05-15T09:15:22Z", "event": "Unauthorized File Access", "employee_id": "EMP-104", "resource": "/finance/salaries_2024.xlsx", "security_level": 3, "department": "Finance"}
+]

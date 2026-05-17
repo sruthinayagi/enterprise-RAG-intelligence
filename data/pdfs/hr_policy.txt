@@ -1,0 +1,18 @@
+# Employee Code of Conduct and Remote Work Policy
+# Status: Internal
+# Security Level: 1 (Employee+)
+# Department: Human Resources
+
+## Remote Work Guidelines
+All employees (Level 1-3) are eligible for the Hybrid Work Model. Employees are expected to be in the office at least 2 days per week.
+
+## Security and Compliance
+Employees must use company-issued VPNs when accessing internal tools like the Employee Portal. Any unauthorized access attempts will be logged in the Security Logs (SEC-LOGS).
+
+## Harassment Policy
+GlobalTech maintains a zero-tolerance policy. Any incidents should be reported to the HR Lead, Michael Chen (Employee ID: EMP-105).
+
+---
+Source: HR Policy Manual 2024
+Access Level: Employee
+Owner: HR-People-Ops
